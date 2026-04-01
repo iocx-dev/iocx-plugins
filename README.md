@@ -36,9 +36,9 @@ If you’ve built a plugin, open a PR to add it here. Include:
 
 If you want to create a plugin, start with the official guide:
 
-→ [Plugin Authoring Guidelines](https://github.com/iocx-dev/iocx/blob/main/docs/specs/plugin-authoring-guidelines.md)
-→ [Plugin API Reference](https://github.com/iocx-dev/iocx/blob/main/docs/specs/plugin-api.md)
-→ [Example Plugins (starter template)](https://github.com/iocx-dev/iocx-plugin-template)
+- [Plugin Authoring Guidelines](https://github.com/iocx-dev/iocx/blob/main/docs/specs/plugin-authoring-guidelines.md)
+- [Plugin API Reference](https://github.com/iocx-dev/iocx/blob/main/docs/specs/plugin-api.md)
+- [Example Plugins (starter template)](https://github.com/iocx-dev/iocx-plugin-template)
 
 The guide covers:
 
